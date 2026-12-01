@@ -5,11 +5,17 @@
 Engineer, Programmer and Professional Procrastinator. Avid CS2 player.
 ---
 
-## 🔧 What I'm into
+## 🔌 Hardware & Tools
 
-- Microelectronics and embedded systems
-- Mechatronics: sensors, actuators, control
-- Low-level programming and how computers actually work
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-E2231A?style=for-the-badge&logo=solidworks&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white)
 
 ## 🛠️ Languages & Tools
 
@@ -22,10 +28,6 @@ Engineer, Programmer and Professional Procrastinator. Avid CS2 player.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
-## 🌱 Currently
-
-- Studying Mechatronic Engineering at the University of Leeds
-- Learning more about microelectronics and embedded development
 
 ## 📫 Find me
 
